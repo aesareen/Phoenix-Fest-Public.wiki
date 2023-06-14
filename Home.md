@@ -9,6 +9,8 @@ The Jupyter Notebook is utterly useless without the right CSV files. For privacy
 | fcutiuba@raleighcharterhs.org |         Cutiuba         |          Fillip          |           12           |                    Pedersen                    |     8. College Applications: Inside Look & Tips for Success     |         22. Cookie Olympiad: Science Olympiad for Dummies        |
 
 
+***
+
 
 * **PF Program.csv** - Data for all the programs for Phoenix Fest. Includes Program Title, Category Number, Room Number, Minimum Number of Students per Room, Maximum Number of Students per Room, The Room Location (by Teacher's name), the Supervisor for the Session, and the Block & Session Name. 
 
@@ -17,6 +19,8 @@ The Jupyter Notebook is utterly useless without the right CSV files. For privacy
 |     RCHS Alumni Speaker: International Opportunities    |     1    |   230  |    13   |    14   |    Arcaro    | Barnett/Tomei | 1 Academics |
 | Car Culture: Car Community in Raleigh & All Things Cars |     4    |   240  |    13   |    14   |     Ricci    |     Ricci     | 4 Community |
 
+***
+
 * **Phoenix Fest Presenters 2023.csv** - A list of all the presenters for the year, with their preferred name, last name, and Email.
 
 |      Name      | Given Name | Family Name |             E-mail            |
@@ -24,6 +28,8 @@ The Jupyter Notebook is utterly useless without the right CSV files. For privacy
 |  Arnav Sareen  |    Arnav   |    Sareen   |  asareen@raleighcharterhs.org |
 | Fillip Cutiuba |   Fillip   |   Cutiuba   | fcutiuba@raleighcharterhs.org |
 
+
+***
 
 * **Total Student List.csv** - A list of all the students at Raleigh Charter, with their first name, last name, grade, advisor, and email. 
 
