@@ -17,7 +17,7 @@ The Jupyter Notebook is utterly useless without the right CSV files. For privacy
 |     RCHS Alumni Speaker: International Opportunities    |     1    |   230  |    13   |    14   |    Arcaro    | Barnett/Tomei | 1 Academics |
 | Car Culture: Car Community in Raleigh & All Things Cars |     4    |   240  |    13   |    14   |     Ricci    |     Ricci     | 4 Community |
 
-* **Phoenix Fest Presenters 2023.csv ** - A list of all the presenters for the year, with their preferred name, last name, and Email.
+* **Phoenix Fest Presenters 2023.csv** - A list of all the presenters for the year, with their preferred name, last name, and Email.
 
 |      Name      | Given Name | Family Name |             E-mail            |
 |:--------------:|:----------:|:-----------:|:-----------------------------:|
