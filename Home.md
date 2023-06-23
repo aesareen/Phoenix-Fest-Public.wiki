@@ -1,5 +1,5 @@
 # Packages and Modules
-The first iteration of this program was written with the [Berkeley Data Science Module](http://www.data8.org/datascience/index.html) because I had experience with it from a course. However, knowing that you dear reader would one day turn to this program and try to use it, I made the decision in the 2022-2023 school year to [Pandas](https://pandas.pydata.org/). You don't have to have experience in Pandas in order to use this program—I sure don't—but my hope is that Pandas is one of the most popular Python packages that you might already have some familiarity with it or if you don't, you can apply what you learn to some outside projects and adventures. Below I have listed the other packages this program uses and to the best of my ability, the packages that I used in 2023. I have also attached the documentation, much of which is incredibly helpful and detailed. 
+The first iteration of this program was written with the [Berkeley Data Science Module](http://www.data8.org/datascience/index.html) because I had experience with it from a course. However, knowing that you, dear reader, would one day turn to this program and try to use it, I made the decision in the 2022-2023 school year to [Pandas](https://pandas.pydata.org/). You don't have to have experience in Pandas to use this program—I sure don't—but my hope is that, Pandas being one of the most popular Python packages, you might already have some familiarity with it, or if you don't, you can apply what you learn to some outside projects and adventures. Below I have listed the other packages this program uses and, to the best of my ability, the versions I used in 2023. I have also attached the documentation, much of which is incredibly helpful and detailed. 
 
 * Built-in Python Packages (using Python 3.7) 
   * Math | [Documentation](https://docs.python.org/3.7/library/math.html)
@@ -17,7 +17,7 @@ The first iteration of this program was written with the [Berkeley Data Science 
 
 # CSV Files
 
-The Jupyter Notebook is utterly useless without the right CSV files. For privacy reasons, these CSV files have been omitted from the Github, but descriptions of each and a sample layout follow. The names follow the names in the program, but they can easily be changed if needed.
+The Jupyter Notebook is utterly useless without the right CSV files. These specific CSV files have been omitted from the Github for privacy reasons, but descriptions of each and a sample layout follow. The variable names follow the names in the program, but they can easily be changed if needed.
 
 * **Phoenix Fest Audience Sign Up 2023 (Responses).csv** - What is gathered from the Google Form during the sign-up period in April. For brevity, only the first two choices from the Academic block are displayed below, but the student should have five choices for each of the five blocks (so 25 choices total). 
 
@@ -59,7 +59,7 @@ The Jupyter Notebook is utterly useless without the right CSV files. For privacy
 # Basic Scheduling "Algorithm"
 The way that I have implemented the scheduling is incredibly basic and mechanical; it was done deliberately—it makes testing a breeze and allows you, the coder, the track the flow of people through every iteration without the relative obscureness of a complex algorithm or even a machine-learning model. 
 
-_Areas of the algorithm and the later coding sections that I feel can be modified and improved upon right away are marked with a :exclamation: and usually accompanied by a brief comment. 
+_Areas of the algorithm and the later coding sections that I feel can be modified and improved upon right away are marked with a :exclamation: and usually accompanied by a brief comment._ 
 
 Here is a verbal overview of every step of the scheduling process:
 * For a particular session, get everyone that signed up for it
@@ -80,7 +80,25 @@ Here is a verbal overview of every step of the scheduling process:
  * Take the difference between the two arrays (the one with all the Extras students, `peoples`, and the new extras students in `reassign`); these are the students that can be reassigned this iteration.
   * :exclamation: From here, the program is essentially an exact copy of `session_assign` with a few modifications to accommodate the fact that the table already has existing data.  _If `session_assign` is able to be changed to reflect this relatively repeat section of code in `reschedule`, that would be a good refactor._
 
-<!-- Talk about final_schedule -->
+***
+* The last main assigning part of the program is `final_schedule`, which assigns everyone who didn't sign up for sessions and the people who didn't get any of their five choices
+  * It calculates the discrepancy between the number of attendees in the sessions and the minimum cap and starts assigning students based on the highest discrepancy 
+  * This means that hopefully, the sessions with the least number of students are the ones that receive students first, while sessions just one or two below their minimum cap are less prioritized 
+    * This part of the code boasts the most convoluted section of code, which is explained in the [code snippets portion](#) 
+  * :exclamation: There is a borrowed set of logic from `session_assign()` in order to assign students _Once again, refactoring this in order to reduce code duplication would be a worthwhile change_. 
+
+***
+That encapsulates the logic functions of the program essentially; the rest of the program is just conglomerating tables together for exportation and document creation, along with the functions for that exportation and document creation. A description of every remaining function is below, along with detailed comments in the file itself. 
+
+* `remove_numbers()` - In 2023, numbers were introduced into the signing-up process in order to make signing up for sessions easier. However, displaying these numbers in a student's personal schedule would be confusing. So this function removes them from session names after the assigning process concludes.
+* `combine()` - Takes all the tables that are generated during the scheduling and rescheduling process for the block and combines them into one table. It requires six tables: The schedule generated from the `schedule` function, the four schedules generated from the `reschedule` function, and the last schedule from `final_schedule`. 
+* `combine_session()` - Very similar objective to `combine()` but just does the process for the entire Phoenix Fest program. It requires five tables, which are the five tables generated by `combine()` for each block. 
+* `people_schedule()` - Takes the schedule generated by `combine()` for a block and displays what session each person has for that block. This makes generating the individual student schedules much easier later. 
+* `session_one()`, `session_two()`, `session_three()`, `session_four()`, `session_five()` - Generates the Phoenix Fest assignments for their respective block
+*`check_sessions()` - Generates the scores for each student once they are assigned to better understand the performance for a specific Phoenix Fest schedule. For more information on how score works, check the [code explanation for it](#).
+* `individual_schedule_generate()` - Utilizing the Docx module, this function generates the individual schedules for each student. If full=True, it does this for all the students on one document. 
+* `rosters_schedule_generate()` - 
+
 
 # Parting notes
 If you are able to implement improvements and they work, **please do so**. That is a golden rule throughout this program: **If you find a way to innovate it or improve performance, do it.** Just make an extra copy just in case you ever need to revert back to the original file. 
