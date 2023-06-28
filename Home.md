@@ -97,7 +97,8 @@ That encapsulates the logic functions of the program essentially; the rest of th
 * `session_one()`, `session_two()`, `session_three()`, `session_four()`, `session_five()` - Generates the Phoenix Fest assignments for their respective block
 *`check_sessions()` - Generates the scores for each student once they are assigned to better understand the performance for a specific Phoenix Fest schedule. For more information on how score works, check the [code explanation for it](#).
 * `individual_schedule_generate()` - Utilizing the Docx module, this function generates the individual schedules for each student. If full=True, it does this for all the students on one document. 
-* `rosters_schedule_generate()` - 
+* `rosters_schedule_generate()` - Similar to `individual_schedules_generate()`, it generates the roster document for teachers that can then be used to take attendance during each session. All the rosters are saved to a single document. 
+
 
 
 # Parting notes
