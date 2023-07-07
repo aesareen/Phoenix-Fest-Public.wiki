@@ -100,6 +100,8 @@ That encapsulates the logic functions of the program essentially; the rest of th
 * `rosters_schedule_generate()` - Similar to `individual_schedules_generate()`, it generates the roster document for teachers that can then be used to take attendance during each session. All the rosters are saved to a single document. 
 * `send_email` - Simply uses `individual_schedule_generate()` to generate an email for a specific student and then uses the SMTP module in order to email them this schedule. More information on the functionality of this function and its limitations can be found in its [code explanation](#).
 * `main()` - The primary function that uses the `session_one()`, `session_two()`, and other functions to generate the rosters and schedules for Phoenix Fest and output them in a single table that can then be used to generate the roster and schedule documents. 
+* `main_export()` - Using the document-creation functions and the built-in Pandas data frame to CSV function, this function saves the documents and the CSVs to a folder for emailing and distribution. 
+
 
 # Parting notes
 If you are able to implement improvements and they work, **please do so**. That is a golden rule throughout this program: **If you find a way to innovate it or improve performance, do it.** Just make an extra copy just in case you ever need to revert back to the original file. 
