@@ -71,7 +71,7 @@ Here is a verbal overview of every step of the scheduling process:
    * `session_assign` does this process for a particular session, while `schedule` does it for an entire block
 
 ***
-
+## How `reschedule` works
 * Now we are getting into the functionality of `reschedule`
   * Take all the students from the "Extras" column and assign them to a new array (if there are any, which there typically are)
     * Using the email addresses of the Extra students, grab their session preferences from the main preferences CSV
@@ -81,6 +81,7 @@ Here is a verbal overview of every step of the scheduling process:
   * :exclamation: From here, the program is essentially an exact copy of `session_assign` with a few modifications to accommodate the fact that the table already has existing data.  _If `session_assign` is able to be changed to reflect this relatively repeat section of code in `reschedule`, that would be a good refactor._
 
 ***
+## How `final_schedule` works
 * The last main assigning part of the program is `final_schedule`, which assigns everyone who didn't sign up for sessions and the people who didn't get any of their five choices
   * It calculates the discrepancy between the number of attendees in the sessions and the minimum cap and starts assigning students based on the highest discrepancy 
   * This means that hopefully, the sessions with the least number of students are the ones that receive students first, while sessions just one or two below their minimum cap are less prioritized 
@@ -88,6 +89,7 @@ Here is a verbal overview of every step of the scheduling process:
   * :exclamation: There is a borrowed set of logic from `session_assign()` in order to assign students _Once again, refactoring this in order to reduce code duplication would be a worthwhile change_. 
 
 ***
+## Explanations of other functions
 That encapsulates the logic functions of the program essentially; the rest of the program is just conglomerating tables together for exportation and document creation, along with the functions for that exportation and document creation. A description of every remaining function is below, along with detailed comments in the file itself. 
 
 * `remove_numbers()` - In 2023, numbers were introduced into the signing-up process in order to make signing up for sessions easier. However, displaying these numbers in a student's personal schedule would be confusing. So this function removes them from session names after the assigning process concludes.
