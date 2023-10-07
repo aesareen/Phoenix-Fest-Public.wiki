@@ -17,7 +17,7 @@ The first iteration of this program was written with the [Berkeley Data Science 
 
 # CSV Files
 
-The Jupyter Notebook is utterly useless without the right CSV files. These specific CSV files have been omitted from the Github for privacy reasons, but descriptions of each and a sample layout follow. The variable names follow the names in the program, but they can easily be changed if needed.
+The Jupyter Notebook is utterly useless without the right CSV files. These specific CSV files have been omitted from the GitHub for privacy reasons, but descriptions of each and a sample layout follow. The variable names follow the names in the program, but they can easily be changed if needed.
 
 * **Phoenix Fest Audience Sign Up 2023 (Responses).csv** - What is gathered from the Google Form during the sign-up period in April. For brevity, only the first two choices from the Academic block are displayed below, but the student should have five choices for each of the five blocks (so 25 choices total). 
 
@@ -66,7 +66,7 @@ Here is a verbal overview of every step of the scheduling process:
   * If the number of students who signed up for a session exceeds the maximum cap for the session, great!
     * Randomly shuffle the students and assign as many students as you can to the session
     * Take all the students who didn't get the session and assign them to a separate column called "Extras"
-  * If the number of students that signed up is lower than the maximum cap, just assigned all the students that signed up to that session
+  * If the number of students that signed up is lower than the maximum cap, just assign all the students that signed up to that session
  * Finally, regardless of the number of students who signed up, adjust the "Attendees" and the "Spots Left" values accordingly. 
    * `session_assign` does this process for a particular session, while `schedule` does it for an entire block
 
