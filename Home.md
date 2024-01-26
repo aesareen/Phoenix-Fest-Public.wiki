@@ -1,6 +1,8 @@
 # Packages and Modules
 The first iteration of this program was written with the [Berkeley Data Science Module](http://www.data8.org/datascience/index.html) because I had experience with it from a course. However, knowing that you, dear reader, would one day turn to this program and try to use it, I made the decision in the 2022-2023 school year to [Pandas](https://pandas.pydata.org/). You don't have to have experience in Pandas to use this program—I sure don't—but my hope is that, Pandas being one of the most popular Python packages, you might already have some familiarity with it, or if you don't, you can apply what you learn to some outside projects and adventures. Below I have listed the other packages this program uses and, to the best of my ability, the versions I used in 2023. I have also attached the documentation, much of which is incredibly helpful and detailed. 
 
+**Note**: A number of changes have been made since this program's initial construction, so to avoid warnings/failures, it is recommended to use the specific versions of Python and the packages 
+
 * Built-in Python Packages (using Python 3.7) 
   * Math | [Documentation](https://docs.python.org/3.7/library/math.html)
   * Random | [Documentation](https://docs.python.org/3.7/library/random.html)
