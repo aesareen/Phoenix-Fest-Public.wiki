@@ -68,7 +68,10 @@ I won't explain this block of code for the other sections, but given how prevale
 
 
 # `final_schedule`
+Coming Soon (maybe)
 
 # `check_sessions` 
+Coming Soon (maybe)
 
 # `send_email()`
+Coming Soon (maybe but more maybe than the other two maybes)
