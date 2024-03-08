@@ -31,8 +31,7 @@ This part of the function filters the preferences table for all the people who c
         & (program_table["Program Title"] == event_name),
         "Max Cap",
     ].item()
-
-```python
+```
 All the max caps for this particular session are in the `programs` table. It also takes into account the block, as Phoenix Fest has had sessions that share the same name across multiple blocks before—never can be too safe! The next block of code does the same for the minimum cap. 
 
 ```python
